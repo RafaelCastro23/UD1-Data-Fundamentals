@@ -25,3 +25,20 @@ You may work in groups of up to 3, note the requirements change slightly (see ru
 - Choose something you are interested in, not only does that help with motivation but it'll help you think of how to apply this units topics and the requirements above in useful ways
 - Ask for help often, the earlier you get started the more time you have to ask your instructor/tutors for guidance
 - *Dream big, build small*. We won't be able to build what we dream up right now, but what is a part of the big idea you have that you *can* build? This could be the start of not only your CS111 final project, but maybe future research, business venture, etc.!
+
+
+# San Diego Tijuana River Pollution Impact Calculator
+
+## Student
+Rafael Castro
+
+## Topic
+This Java program asks the user for pollution information about the Tijuana River. It calculates a contamination index, estimates cleanup costs, assigns a water quality rating, and displays a formatted report.
+
+## Program Description
+## Features
+- User input
+- Static methods
+- Calculations
+- Formatted output
+- Uses String, int, and double variables
